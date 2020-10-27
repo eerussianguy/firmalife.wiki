@@ -5,3 +5,4 @@
 **World gen**
 * [Fruit Trees](https://github.com/eerussianguy/firmalife/wiki/Fruit-Trees)
 * [Halite](https://github.com/eerussianguy/firmalife/wiki/Halite)
+* [Cinnamon Trees](https://github.com/eerussianguy/firmalife/wiki/Cinnamon-Trees)
