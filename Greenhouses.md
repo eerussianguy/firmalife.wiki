@@ -1,0 +1,39 @@
+Apologies in advance for the lack of detail on this page. I have little time to work on documentation.
+
+![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/valid_greenhouse.png)
+
+The greenhouse is a multiblock that follows a set of rules. There is no theoretical limit to how large a greenhouse can be, given the rules are followed. that said, I have hardcoded a very large limit just to be safe.
+
+There are five blocks you need to understand in order to make a greenhouse:
+
+**The Climate Station**
+
+The climate station is the brain of your greenhouse. You'll notice it either appears icy or watery in the front. If your climate station turns to ice, your crops are going to die! The climate station _must_ be placed in the corner of the greenhouse, with the ice/water part facing in the direction the roof slopes up and down.
+
+![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/climate_station.png)
+
+The climate station randomly updates itself, but if you'd like to force an update, right click it.
+
+**The Greenhouse Wall**
+
+The greenhouse wall should make up the sides of your greenhouse. The walls should be 3 high, and form a 'seal' around the greenhouse. A proper greenhouse wall is touching the interior but is not in it, i.e. no part of the block the greenhouse wall is on should be considered indoors. You know you placed it correctly if the walls meet snugly in the corner.
+
+For a greenhouse wall to work as a wall, it needs glass. Right click with some glass panes to fill it up.
+
+![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/arcs.png)
+
+**The Greenhouse Door**
+
+The door can be placed on the front and back walls (where the roof forms its triangle shape). It should be placed flush with the walls around it.
+
+![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/base.png)
+
+**The Greenhouse Roof**
+
+The roof should essentially form a staircase leading from one block up and in from the top of the wall, to the top, and then back down. If your roof is an odd number of blocks wide, the top block must be right clicked with a hammer to form a 'slab' block to even the transition. Note that this is required if your roof is an odd number of blocks wide.
+
+**The Quad Planter**
+
+The quad planter is what you use to grow food in the greenhouse. It needs to be in a valid greenhouse to function. It will accept these crops: beet, cabbage, carrot, garlic, onion, potato, soybean. Crops in the quad planter will grow as long as you water them regularly and they are in a valid greenhouse. Shift click to take grown crops out.
+
+Note that the quad planter may take a few seconds to update when you right click it. There's nothing I can do about this, sorry.
