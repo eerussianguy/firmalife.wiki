@@ -1,6 +1,7 @@
 **Devices**
 * [Leaf Mat](https://github.com/eerussianguy/firmalife/wiki/Leaf-Mat)
 * [Oven](https://github.com/eerussianguy/firmalife/wiki/Oven)
+* [Greenhouse](https://github.com/eerussianguy/firmalife/wiki/Greenhouses)
 
 **World gen**
 * [Fruit Trees](https://github.com/eerussianguy/firmalife/wiki/Fruit-Trees)
