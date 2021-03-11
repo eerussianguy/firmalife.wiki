@@ -1,4 +1,4 @@
-Different types of trees in TFC have the possibility to drop delicious nuts for you to snack on.  First, you'll need to make yourself a Nut Hammer. See JEI for how to do it.
+Different types of trees in TFC have the possibility to drop delicious nuts for you to snack on.  First, you'll need to make yourself a Mallet. See JEI for how to do it.
 
 Now find a tree to shake and right click the trunk with your hammer to get those nuts down.
 * **Hickory** - Pecan Nuts
