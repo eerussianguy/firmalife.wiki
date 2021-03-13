@@ -16,3 +16,4 @@
 * [Nut](https://github.com/eerussianguy/firmalife/wiki/Nut-CT)
 * [Oven](https://github.com/eerussianguy/firmalife/wiki/Oven-CT)
 * [Planter](https://github.com/eerussianguy/firmalife/wiki/Planter-CT)
+* [Pumpkin Carving](https://github.com/eerussianguy/firmalife/wiki/Pumpkin-Carving-CT)
