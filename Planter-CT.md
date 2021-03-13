@@ -3,7 +3,7 @@ Planter Crafttweaker support:
 import mods.firmalife.Planter;
 
 // Planter.addRecipe(IIngredient input, ItemStack output, float chance, boolean large);
-Planter.addRecipe(<minecraft:stone>, <minecraft:dirt>, 0.5);
+Planter.addRecipe(<minecraft:stone>, <minecraft:dirt>, 0.5, false);
 
 // Planter.removeRecipe(string recipe_name);
 // Planter.removeRecipe(IItemStack output);
