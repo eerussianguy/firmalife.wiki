@@ -1,6 +1,6 @@
 Planter Crafttweaker support:
 
-It will search in the game files for textures under firmalife:textures/crops/(name)_(stage) from 0 -> max stage. The rest is taken care of for you
+It will search in the game files for textures under firmalife:textures/crops/(name)_(stage) from 0 -> max stage. This means you need a resource pack. The rest is taken care of for you
 
 ```zenscript
 import mods.firmalife.Planter;
