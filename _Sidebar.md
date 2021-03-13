@@ -12,7 +12,7 @@
 
 **Crafttweaker**
 * [Cracking](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
-* [Drying](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
-* [Nut](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
-* [Oven](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
-* [Planter](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
+* [Drying](https://github.com/eerussianguy/firmalife/wiki/Drying-CT)
+* [Nut](https://github.com/eerussianguy/firmalife/wiki/Nut-CT)
+* [Oven](https://github.com/eerussianguy/firmalife/wiki/Oven-CT)
+* [Planter](https://github.com/eerussianguy/firmalife/wiki/Planter-CT)
