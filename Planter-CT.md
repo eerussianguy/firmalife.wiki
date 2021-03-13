@@ -1,9 +1,12 @@
 Planter Crafttweaker support:
+
+It will search in the game files for textures under firmalife:textures/crops/(name)_(stage) from 0 -> max stage. The rest is taken care of for you
+
 ```zenscript
 import mods.firmalife.Planter;
 
-// Planter.addRecipe(IIngredient input, ItemStack output, float chance, boolean large);
-Planter.addRecipe(<minecraft:stone>, <minecraft:dirt>, 0.5, false);
+// Planter.addRecipe(IIngredient input, ItemStack output, int stages, boolean large);
+Planter.addRecipe(<minecraft:stone>, <minecraft:dirt>, 5, false);
 
 // Planter.removeRecipe(string recipe_name);
 // Planter.removeRecipe(IItemStack output);
