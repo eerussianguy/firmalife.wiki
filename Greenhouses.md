@@ -4,7 +4,7 @@ Apologies in advance for the lack of detail on this page. I have little time to 
 
 The greenhouse is a multiblock that follows a set of rules. There is no theoretical limit to how large a greenhouse can be, given the rules are followed. that said, I have hardcoded a very large limit just to be safe.
 
-There are five blocks you need to understand in order to make a greenhouse:
+There are a few blocks you need to understand in order to make a greenhouse:
 
 **The Climate Station**
 
@@ -37,3 +37,7 @@ The roof should essentially form a staircase leading from one block up and in fr
 The quad planter is what you use to grow food in the greenhouse. It needs to be in a valid greenhouse to function. It will accept these crops: beet, cabbage, carrot, garlic, onion, potato, soybean. Crops in the quad planter will grow as long as you water them regularly and they are in a valid greenhouse. Shift click to take grown crops out.
 
 Note that the quad planter may take a few seconds to update when you right click it. There's nothing I can do about this, sorry.
+
+**The Large Planter**
+
+The large planter works the same as the quad, but only holds one plant. It will accept these crops: both bell peppers, sugarcane, tomato, maize, jute, and green beans.
