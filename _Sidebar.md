@@ -9,3 +9,10 @@
 * [Halite](https://github.com/eerussianguy/firmalife/wiki/Halite)
 * [Cinnamon Trees](https://github.com/eerussianguy/firmalife/wiki/Cinnamon-Trees)
 * [Pumpkins and Melons](https://github.com/eerussianguy/firmalife/wiki/Pumpkins-and-Melons)
+
+**Crafttweaker**
+* [Cracking](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
+* [Drying](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
+* [Nut](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
+* [Oven](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
+* [Planter](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
