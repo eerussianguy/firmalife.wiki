@@ -32,6 +32,8 @@ The door can be placed on the front and back walls (where the roof forms its tri
 
 The roof should essentially form a staircase leading from one block up and in from the top of the wall, to the top, and then back down. If your roof is an odd number of blocks wide, the top block must be right clicked with a hammer to form a 'slab' block to even the transition. Note that this is required if your roof is an odd number of blocks wide.
 
+Note that planters placed within the roof aren't valid.
+
 **The Quad Planter**
 
 The quad planter is what you use to grow food in the greenhouse. It needs to be in a valid greenhouse to function. It will accept these crops: beet, cabbage, carrot, garlic, onion, potato, soybean. Crops in the quad planter will grow as long as you water them regularly and they are in a valid greenhouse. Shift click to take grown crops out.
