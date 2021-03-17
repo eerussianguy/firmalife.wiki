@@ -27,6 +27,8 @@ In order for your oven to be functional, you must cure the oven. Ovens can accep
 Ovens have no limit to how long they can be, provided they follow the above rules. However, don't be surprised if stuff doesn't work exactly right if you make a 100 block long oven! Here's an example of a valid complete oven:  
 ![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/completeoven.png)
 
-One last thing: If your oven is cured, you can't take stuff out with your bare hands (unless you want to take damage). The solution is to craft a Peel, and right click on the oven using that, in order to avoid hurting yourself:    
+If your oven has been used recently, you can't take stuff out with your bare hands (unless you want to take damage). The solution is to craft a Peel, and right click on the oven using that, in order to avoid hurting yourself:    
 
 ![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/peel.png)
+
+Ovens will heat each other through their warmth. That means, you can light one oven, and the rest will not need fuel, and will in fact light themselves!
