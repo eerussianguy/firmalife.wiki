@@ -47,3 +47,13 @@ Note that the quad planter may take a few seconds to update when you right click
 **The Large Planter**
 
 The large planter works the same as the quad, but only holds one plant. It will accept these crops: both bell peppers, sugarcane, tomato, maize, jute, and green beans.
+
+**The Hanging Planter**
+
+Squash, melon, and pumpkin seeds can be crafted with a greenhouse wall to make a hanging planter. They are meant to be horizontal beams going across the top of your greenhouse, anchoring on each wall. Hanging planters don't have to be watered, and will regularly produce food as long as the greenhouse is valid
+
+**Trellises**
+
+Trellises are used for bushes. Craft a trellis block with a bush to get started. Place it on the ground in your greenhouse. In 30 days, it will grow fruit. This can be harvested. If you wait 20 more days, leaving the fruit on the bush, it will grow vertically if there's an empty trellis to grow into.
+
+You can then shift right click to remove the new bush, or leave it to grow some more.
