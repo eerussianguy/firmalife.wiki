@@ -2,8 +2,8 @@ Oven Crafttweaker support:
 ```zenscript
 import mods.firmalife.Oven;
 
-// Oven.addRecipe(string recipe_name, IIngredient input, ItemStack output, float chance);
-Oven.addRecipe("test", <minecraft:stone>, <minecraft:dirt>, 0.5);
+// Oven.addRecipe(string recipe_name, IIngredient input, ItemStack output, int duration);
+Oven.addRecipe("test", <minecraft:stone>, <minecraft:dirt>, 2000);
 
 // Oven.removeRecipe(string recipe_name);
 // Oven.removeRecipe(IItemStack output);
