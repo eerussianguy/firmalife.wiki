@@ -3,6 +3,7 @@
 * [Oven](https://github.com/eerussianguy/firmalife/wiki/Oven)
 * [Greenhouse](https://github.com/eerussianguy/firmalife/wiki/Greenhouses)
 * [Smoke Rack](https://github.com/eerussianguy/firmalife/wiki/Smoke-Rack)
+* [Beehive](https://github.com/eerussianguy/firmalife/wiki/Beekeeping)
 
 **World gen**
 * [Fruit Trees](https://github.com/eerussianguy/firmalife/wiki/Fruit-Trees)
