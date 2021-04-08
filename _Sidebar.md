@@ -12,6 +12,7 @@
 * [Cinnamon Trees](https://github.com/eerussianguy/firmalife/wiki/Cinnamon-Trees)
 * [Pumpkins and Melons](https://github.com/eerussianguy/firmalife/wiki/Pumpkins-and-Melons)
 * [Pineapples](https://github.com/eerussianguy/firmalife/wiki/Pineapples)
+* [Cheesemaking](https://github.com/eerussianguy/firmalife/wiki/Cheesemaking)
 
 **Crafttweaker**
 * [Cracking](https://github.com/eerussianguy/firmalife/wiki/Cracking-CT)
