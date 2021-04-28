@@ -21,7 +21,7 @@ Chimneys can be two blocks to the left or right, if you like:
 ![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/maxchimney.png)
 
 
-In order for your oven to be functional, you must cure the oven. Ovens can accept any fuel that TFC will accept. Using different fuels currently has no effect -- they are all the same and will always be consumed after the recipe completes. To cure your oven, light it with a piece of straw in the input slot. You can put stuff inside the oven with right click. When an oven is cured, it will also attempt to cure any adjacent walls or chimneys. **Make sure you cure all ovens in your structure before using them**, or else your items might be lost! Below is the result of curing just one oven:  
+In order for your oven to be functional, you must cure the oven. Ovens can accept any fuel that TFC will accept. Using different fuels currently has no effect -- they are all the same and will always be consumed after the recipe completes. To cure your oven, put a piece of straw in the input slot in the front, with two pieces of fuel in the back, and light it. You can put stuff inside the oven with right click. When an oven is cured, it will also attempt to cure any adjacent walls or chimneys, but each oven block must cure itself. **Make sure you cure all ovens in your structure before using them**, or else your items might be lost! Below is the result of curing just one oven:  
 ![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/partialcure.png)
 
 Ovens have no limit to how long they can be, provided they follow the above rules. However, don't be surprised if stuff doesn't work exactly right if you make a 100 block long oven! Here's an example of a valid complete oven:  
