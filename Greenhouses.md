@@ -12,7 +12,15 @@ The climate station is the brain of your greenhouse. You'll notice it either app
 
 ![](https://raw.githubusercontent.com/eerussianguy/firmalife/master/docs/climate_station.png)
 
-The climate station randomly updates itself, but if you'd like to force an update, right click it.
+The climate station randomly updates itself, but if you'd like to force an update, right click it. This also has the effect of 'updating' all greenhouse-related blocks inside.
+
+Climate stations can be upgraded 5 times, sequentially, via crafting:
+* Tier 0: The default climate station
+* Tier 1: Visualizes the greenhouse's protected region, and the location of incorrect blocks, when right-clicked.
+* Tier 2: Planters grow slightly faster
+* Tier 3: Enable growing grains in large planters
+* Tier 4: Enable growing fruit trees in bonsai pots
+* Tier 5: Spouts and Sprinklers get watered automatically
 
 **The Greenhouse Wall**
 
@@ -57,3 +65,10 @@ Squash, melon, and pumpkin seeds can be crafted with a greenhouse wall to make a
 Trellises are used for bushes. Craft a trellis block with a bush to get started. Place it on the ground in your greenhouse. In 30 days, it will grow fruit. This can be harvested. If you wait 20 more days, leaving the fruit on the bush, it will grow vertically if there's an empty trellis to grow into.
 
 You can then shift right click to remove the new bush, or leave it to grow some more.
+
+**Bonsai Pots**
+
+Bonsai Pots grow fruit trees. Craft a large planter with a sapling, and let it go. You need a Tier 4 climate station in order for it to work. These give 3 fruit on harvest, but grow much slower.
+
+**Spouts and Sprinklers**
+Spouts and Sprinklers are your tools for automatic watering of planters. They require a barrel of fresh water (or if playing with other mods, some kind of tank or pipe). Spouts will only water the block in the column below, up to a few blocks below. Sprinklers will water a 5x5 area around, centered on the sprinkler. You can tell if it's working by the particle effect. Tier 5 climate stations will remove the need to supply it with water.
