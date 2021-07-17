@@ -54,7 +54,7 @@ Note that the quad planter may take a few seconds to update when you right click
 
 **The Large Planter**
 
-The large planter works the same as the quad, but only holds one plant. It will accept these crops: both bell peppers, sugarcane, tomato, maize, jute, and green beans.
+The large planter works the same as the quad, but only holds one plant. It will accept these crops: both bell peppers, sugarcane, tomato, jute, and green beans. It will accept grains if you have a tier 3 climate station.
 
 **The Hanging Planter**
 
