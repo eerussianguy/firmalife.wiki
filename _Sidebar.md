@@ -1,4 +1,5 @@
 # 1.18
+* [Differences from 1.12 to 1.18](https://github.com/eerussianguy/firmalife/wiki/Differences-1.12-to-1.18)
 
 # 1.12
 
