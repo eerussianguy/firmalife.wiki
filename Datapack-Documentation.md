@@ -118,7 +118,8 @@ Smoking recipes use a bit of trickery to make sure they apply/accept the right c
       }
     ]
   }
-}```
+}
+```
 
 Let me do a little explaining. TFC Ingredients can *delegate* to each other. This means most ingredients have an `ingredient` field that lets them specify an ingredient that must also pass in order for this ingredient to work. The above example first checks that the item is not rotten, then that it has the trait `tfc:brined`, then that it does *not* have the trait `firmalife:smoked`, then checks that it is in the tag `tfc:foods/raw_meats`.
 
@@ -153,7 +154,8 @@ Oven recipes are also simple, but have extra parameters.
   },
   "temperature": 200,
   "duration": 1000
-}```
+}
+```
 
 **Vat**
 
@@ -188,7 +190,8 @@ Vat recipes are similarly specified to barrel recipes, with some added parameter
     "item": "minecraft:sugar",
     "count": 3
   }
-}```
+}
+```
 
 **Mixing Bowl**
 
