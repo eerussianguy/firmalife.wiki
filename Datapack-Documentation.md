@@ -218,7 +218,8 @@ The mixing bowl operates very similarly to that of the TFC pot.
   "output_item": {
     "item": "firmalife:food/butter"
   }
-}```
+}
+```
 
 **Pumpkin Knapping**
 
